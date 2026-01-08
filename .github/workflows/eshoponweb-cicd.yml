@@ -8,8 +8,8 @@ env:
   RESOURCE-GROUP: rg-eshoponweb
   LOCATION: northcentralus
   TEMPLATE-FILE: infra/webapp.bicep
-  SUBSCRIPTION-ID: b905a7c5-0b8e-4891-8e6d-591aa50a00d4
-  WEBAPP-NAME: eshoponweb-webapp58115246
+  SUBSCRIPTION-ID: 14b5ce40-ca09-42bc-ba94-d9fee4d929b1
+  WEBAPP-NAME: eshoponweb-webapp58134441
 
 jobs:
   #Build, test and publish .net web project in repository
